@@ -24,12 +24,12 @@ My work includes booking platforms, insurance marketplaces, e-commerce, and busi
 
 ## Selected projects
 
-| Project | Focus | Role |
-| :--- | :--- | :--- |
-| [InsureMart](https://insuremart.pk/) | Digital insurance marketplace & policy lifecycle | Full-stack Developer |
-| [Area Limo Service](https://arealimoservice.com/) | Transportation booking & payment workflows | Backend Developer |
-| [RBEX Parts](https://rbex.parts/) | Automotive parts e-commerce & Laravel APIs | Laravel Developer |
-| [Atomshop](https://atomshop.pk/) | E-commerce & installment shopping workflows | Backend Developer |
+| Project | Focus | Role | Case study |
+| :--- | :--- | :--- | :--- |
+| [InsureMart](https://insuremart.pk/) | Digital insurance marketplace & policy lifecycle | Full-stack Developer | [InsureMart project](https://sharjeelkhalid.vercel.app/projects/insure-mart) |
+| [Area Limo Service](https://arealimoservice.com/) | Transportation booking & payment workflows | Backend Developer | [Area Limo Service project](https://sharjeelkhalid.vercel.app/projects/area-limoservice) |
+| [RBEX Parts](https://rbex.parts/) | Automotive parts e-commerce & Laravel APIs | Laravel Developer | [RBEX Parts project](https://sharjeelkhalid.vercel.app/projects/rbex-parts) |
+| [Atomshop](https://atomshop.pk/) | E-commerce & installment shopping workflows | Backend Developer | [Atomshop project](https://sharjeelkhalid.vercel.app/projects/atomshop) |
 
 Explore more details, project screenshots, and my experience on my **[portfolio website](https://sharjeelkhalid.vercel.app/)**.
 
