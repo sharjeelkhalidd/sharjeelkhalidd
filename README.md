@@ -31,7 +31,7 @@ My work includes booking platforms, insurance marketplaces, e-commerce, and busi
 | [RBEX Parts](https://rbex.parts/) | Automotive parts e-commerce & Laravel APIs | Laravel Developer |
 | [Atomshop](https://atomshop.pk/) | E-commerce & installment shopping workflows | Backend Developer |
 
-Explore more details, project screenshots, and my experience on my **[portfolio website](https://sharjeelkhalid.vercel.app/)**. You can also view the [portfolio source code](https://github.com/m-sharjeel-dev/my-portfolio).
+Explore more details, project screenshots, and my experience on my **[portfolio website](https://sharjeelkhalid.vercel.app/)**. You can also view the [portfolio source code](https://github.com/sharjeelkhalidd/my-portfolio).
 
 ## Let's connect
 
