@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Sharjeel Khalid | Full-stack PHP and Laravel Developer</title>
+  <desc id="desc">Navy and cyan developer portfolio banner with a stylized PHP terminal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f38"/><stop offset="1" stop-color="#07111f"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".13"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8297ba" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="278" rx="22" fill="url(#bg)" stroke="#344b66" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="276" rx="21" fill="url(#grid)"/>
+  <ellipse cx="864" cy="138" rx="270" ry="160" fill="url(#glow)"/>
+  <rect x="40" y="38" width="52" height="52" rx="12" fill="#12374a" stroke="#67e8f9" stroke-opacity=".7"/>
+  <text x="66" y="72" text-anchor="middle" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="20" font-weight="bold">SK</text>
+  <text x="110" y="59" fill="#67e8f9" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="3">DEVELOPER PROFILE</text>
+  <text x="110" y="80" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14">LAHORE, PAKISTAN</text>
+  <text x="40" y="150" fill="#f8fafc" font-family="Arial,sans-serif" font-size="51" font-weight="bold" letter-spacing="-1.8">Sharjeel Khalid</text>
+  <text x="40" y="194" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Full-stack PHP &amp; Laravel Developer</text>
+  <text x="40" y="229" fill="#b8c8dc" font-family="Arial,sans-serif" font-size="17">Building reliable web applications and practical APIs.</text>
+  <rect x="40" y="247" width="128" height="4" rx="2" fill="url(#accent)"/>
+  <g transform="translate(685 56)">
+    <rect width="275" height="170" rx="14" fill="#0b1729" stroke="#335269"/>
+    <rect x="0" y="0" width="275" height="34" rx="14" fill="#182c42"/>
+    <circle cx="18" cy="17" r="4" fill="#f87171"/><circle cx="31" cy="17" r="4" fill="#facc15"/><circle cx="44" cy="17" r="4" fill="#4ade80"/>
+    <text x="137" y="21" text-anchor="middle" fill="#9cb0c7" font-family="monospace" font-size="11">developer.php</text>
+    <text x="20" y="66" fill="#67e8f9" font-family="monospace" font-size="16">&lt;?php</text>
+    <text x="20" y="94" fill="#cbd5e1" font-family="monospace" font-size="13">$focus = 'Laravel';</text>
+    <text x="20" y="119" fill="#cbd5e1" font-family="monospace" font-size="13">$build = 'Web apps';</text>
+    <text x="20" y="148" fill="#a5f3fc" font-family="monospace" font-size="13">// Solve real problems</text>
+  </g>
+</svg>
